@@ -7,7 +7,11 @@
 ## 🚀 About Me
 
 ## 💻 Technologies & Skills
-🔹 Languages: 
+🔹 Languages: HTML5, CSS3, JavaScript, TypeScript, PHP, Ruby, Python, SQL <br>
+🔹 Frameworks & Libraries: Ruby on Rails, Laravel, NextJS, NestJS, Bootstrap, ReactJS <br>
+🔹 Cloud & DevOps: Visual Studio code, AWS (S3, CloudFront, IAM), Microsoft Azure, Docker, Git, GitHub Actions, CI/CD, OIDC
+
+
 ## ⭐️ Featured Projects
 
 ## 🧲 Let's connect
