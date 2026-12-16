@@ -5,6 +5,9 @@
 
 
 ## 🚀 About Me
+🔹 I am a Software developer with a focus on UI/UX development, I am passionate about creating intuitive web and mobile applications.<br>
+🔹 I have a Master’s in Software Engineering from Kennesaw State University, graduated Fall 2025 <br>
+🔹 I am Committed to the continuous learning of new technologies and constantly attentive to industry trends, in order to design secure and reliable applications.
 
 ## 💻 Technologies & Skills
 🔹 Languages: HTML5, CSS3, JavaScript, TypeScript, PHP, Ruby, Python, SQL <br>
