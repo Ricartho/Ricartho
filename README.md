@@ -14,9 +14,9 @@
 
 ## ⭐️ Featured Projects
 
-## 🧲 Let's connect
-✉️ Email: ricarthofranch@icloud.com <br>
-🔗 LinkedIn: https://www.linkedin.com/in/ricarthofranck/
+## 🧲 Let's connect!
+✉️ Email: ricarthofranck@icloud.com <br>
+🔗 LinkedIn: [ricarthofranck](https://www.linkedin.com/in/ricarthofranck/)
 
 <!--
 **Ricartho/Ricartho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
