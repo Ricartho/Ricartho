@@ -17,7 +17,7 @@
 
 ## ⭐️ Featured Projects
 
-## 🧲 Let's connect!
+## 🧲 Let's be in touch!
 ✉️ Email: ricarthofranck@icloud.com <br>
 🔗 LinkedIn: [ricarthofranck](https://www.linkedin.com/in/ricarthofranck/)
 
