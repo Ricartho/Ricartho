@@ -16,6 +16,13 @@
 
 
 ## ⭐️ Featured Projects
+### 📎 Student Engagement Web Portal | User Interface <br>
+💻 Tech Stack: JavaScript, React & React Router <br>
+🔹 Contributed to the development of the root page, which serves as the main structure / layout for the application.<br>
+🔹 Assistance with defining application routes using React Router. <br>
+🔹 Participated in the implementation of API call methods for retrieving data from the backend application. <rb>
+
+
 
 ## 🧲 Let's be in touch!
 ✉️ Email: ricarthofranck@icloud.com <br>
