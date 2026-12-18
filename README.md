@@ -21,7 +21,15 @@
 🔹 Contributed to the development of the root page, which serves as the main structure / layout for the application.<br>
 🔹 Assistance with defining application routes using React Router. <br>
 🔹 Participated in the implementation of API call methods for retrieving data from the backend application. <br>
-🔗 [View repository](https://github.com/Ricartho/capstone_fe) 
+🔗 [View repository](https://github.com/Ricartho/capstone_fe) <br>
+
+### 📎 Student Engagement Web Portal | Web Service <br>
+💻 Tech Stack: JavaScript, TypeScript, Nest.JS, MongoDB <br>
+🔹 Contributed to the configuration of the MongoDB instance for data persistence. <br>
+🔹 Worked on the implementation of the source code for the application's various modules. <br/>
+🔹 Worked on setting up the application's email-sending service. <br>
+🔹 Assisted in the implementation of all controller actions corresponding to the routes of the front-end application. <br/>
+🔗 [View repository](https://github.com/Ricartho/capstone_api) <br>
 
 
 
